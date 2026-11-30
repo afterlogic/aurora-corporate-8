@@ -27,9 +27,9 @@
     "test:e2e-mobile:report": "playwright show-report modules/CoreMobileWebclient/vue-mobile/playwright-report",
     "test:e2e-mobile:install-browsers": "playwright install chromium firefox webkit"
   },
-  "dependencies": {
-    "corewebclient": "file:./modules/CoreWebclient"
-  },
+  "workspaces": [
+    "modules/CoreWebclient"
+  ],
   "devDependencies": {
     "@playwright/test": "^1.49.0"
   }
